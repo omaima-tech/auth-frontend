@@ -1,7 +1,8 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  // ✅ Yeh line badlo
+  baseURL: import.meta.env.VITE_API_URL || 'https://auth-backend-sigma-lime.vercel.app/api',
 });
 
 // Attach token to every request
